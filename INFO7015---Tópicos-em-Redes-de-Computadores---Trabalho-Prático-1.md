@@ -3,16 +3,16 @@ Este trabalho consiste em fazer a reprodução do artigo intitulado "_Jellyfish:
 **Fonte do artigo:** [http://pbg.cs.illinois.edu/papers/jellyfish-nsdi12.pdf](http://pbg.cs.illinois.edu/papers/jellyfish-nsdi12.pdf)
 
 **Autores:** Singla, A., Hong, C. Y., Popa, L., & Godfrey, P. B. (2012, April). Jellyfish: Networking Data Centers, Randomly. In NSDI (Vol. 12, pp. 1-6).
-**_________________________________________________________________________________________________________**
+**__________________________________________________________________________________________________**
 
 ## **Estado da arte**
 
 O artigo versa na capacidade de expansão dos Data Centers e suas escalabilidade, onde foi apresentado o Jellyfis como uma solução na interconexão de rede de alta capacidade, o qual foi adotado uma topologia de gráfico aleatório, produzindo assim, uma expansão incremental. Este experimento produziu um resoltado surprendente e eficiente, frente aos custos do já conhecido algoritmo Fat-Tree, o qual suporta até 25% mais servidores em plena capacidade, usando o mesmo equipamento na escala de alguns milhares de nós, outro ponto importante é que melhora tamvbém a escalabilidade, o Jellyfish permite grande flexibilidade na construção de redes diferentes graus. Porém Jellyfish traz novos desafios em roteamento, layout físico e conectividade. Desta forma, este artigo trata a problemática para resolver desafios de natureza com data center, multiplos caminhos, conectividade densa, e o principal, desenpenho frente ao conhecido algoritmo Fat-Tree para esta infraestrutura. Com isto, conclui-se que os agrupamentos em gráficos aleatórios, são arquiteturas flexíveis para redes de datacenters, representando assim, uma inovação aplicada na resolução dos problemas de expansão incremental e eterogênea, além de proporcionar alta capacidade, usabilidade de multicaminhos (MPTCP), apresenta resiliência e tolerância a falta.
 Desta forma, o trabalho centra-se em reproduzir a Tabela 1 que apresenta a comparação entre os ambientes COM MPTCP e SEM MPTCP, ambos aplicados para ecmp8 e 8_shortest, com 1 e com 8 fluxos para ambos respectivamente. Como forma de referência é apresentada a Figura 1 e o Gráfico a seguir:
 
-[Figure 9](https://drive.google.com/open?id=1hJDa1KjRqSefcfATNsGFg2htqscAY_UV) - Comparativo dos algoritmos aplicados no artigo.
+[Figura 9](https://drive.google.com/open?id=1hJDa1KjRqSefcfATNsGFg2htqscAY_UV) - Comparativo dos algoritmos aplicados no artigo.
 
-[https://drive.google.com/open?id=1ZGDG44bkMwVFQ_wWj4Gn1O5pJGdEv1iF](Tabela 1) - Comparativo dos algoritmos aplicados no artigo.
+[Tabela 1 ](https://drive.google.com/open?id=1ZGDG44bkMwVFQ_wWj4Gn1O5pJGdEv1iF) - Comparativo dos algoritmos aplicados no artigo.
 
 
 
