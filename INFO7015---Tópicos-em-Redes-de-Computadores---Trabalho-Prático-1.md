@@ -83,7 +83,16 @@ O script principal é o **treinamentos.sh**, pois é através dele que todas os 
 
 [**Tabela 2** - Geração com 78 Servidores.](https://drive.google.com/open?id=1xUguBaqWcHxm6y89EOIazfl8wM8s9A-I)
 
+- Você poderá acessar todas as informações no diretório resultado78.
+
 - A tabela oficial para os experimentos que se aproximou dos resultados experados, só foram possíveis através da passagem de parâmetros para 10 servidores, como segue:
 
 [**Tabela 3** - Geração para 10 Servidores](https://drive.google.com/open?id=1oUi-1XoDy3PAv-uOt8coXipNW9PYOXrJ)
+
+- Você poderá acessar todas as informações no diretório resultado10.
+
+Todos estes resultados podem ser acessados nos links disponíeis no repositório GIT.
+
+**____________________________________________________________________________**
+
 
