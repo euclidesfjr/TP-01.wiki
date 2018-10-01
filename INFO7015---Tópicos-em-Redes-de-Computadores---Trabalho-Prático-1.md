@@ -3,7 +3,7 @@ Este trabalho consiste em fazer a reprodução do artigo intitulado "_Jellyfish:
 **Fonte do artigo:** [http://pbg.cs.illinois.edu/papers/jellyfish-nsdi12.pdf](http://pbg.cs.illinois.edu/papers/jellyfish-nsdi12.pdf)
 
 **Autores:** Singla, A., Hong, C. Y., Popa, L., & Godfrey, P. B. (2012, April). Jellyfish: Networking Data Centers, Randomly. In NSDI (Vol. 12, pp. 1-6).
-**_________________________________________________________________________________**
+**____________________________________________________________________________**
 
 ## **Estado da arte**
 
