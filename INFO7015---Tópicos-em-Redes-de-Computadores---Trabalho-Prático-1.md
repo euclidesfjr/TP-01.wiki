@@ -103,3 +103,11 @@ Todos estes resultados podem ser acessados nos links disponíeis no repositório
 **____________________________________________________________________________**
 
 
+**========== GERAÇÃO DO FAT-TREE ============**
+
+Todos os ambientes de simulação que tentei configurar não obtive sucesso, uma vez que não funcionou este ambiente. Em contato com um dos alunos citados no site [Stanford - cs244](https://web.stanford.edu/class/cs244/staff.html), o Sr. Emre Orbay Staff  e o mesmo reportou o seguinte:
+
+So when we ran that class, that assignment didn’t work very well. We used a mininet + RipL-Pox setup, check out RipL-pox. But there were issues with it and only worked after extensive mininet debugging.
+
+Então, eu não consegui resultados algum nesta tarefa até o momento.
+
