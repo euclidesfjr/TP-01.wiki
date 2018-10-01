@@ -42,9 +42,21 @@ O simulador de redes Mininet foi instalado através das documentações disponí
 *   Iperf
 
 
-Todos as configurações foram feitas no seguinte diretório [CS244_jellyfish/](https://github.com/euclidesfjr/TP-01/tree/master/CS244_jellyfish)
+Todos as configurações foram feitas no seguinte diretório [**CS244_jellyfish/**](https://github.com/euclidesfjr/TP-01/tree/master/CS244_jellyfish)
+- Este foi o ambiente utilizado para gerar os resultados e assim, deve-se entrar no seguinte diretório:
+ CS244_jellyfish
+    |
+     ----> pox
+            |
+            ----> ext
+Dentro deste diretório, foram construídos os scripts que fazem toda a geração para coleta dos resultados de acordo com o tipo da topologia, FatTree e Jellyfish.
+A primeira execução foi gerar o gráfico e para isto, deve-se executar o seguinte comando:
+      $sudo python graph.py
+A partir deste momento, o programa em Python que gera o gráfico através da biblioteca Networkx que é instanciada na classse class NXTopology. Assim, todo o desenvolvimento para a geração do gráfico, foi possível. O que a figura 1 neste momento apresenta, são valores próximos do gráfico original, bem como a figura 2, apresenta o Grafo geral da rede criada na execução do programa.
 
-https://github.com/euclidesfjr/TP-01/tree/master/CS244_jellyfish
+[**Gráfico 1** - Gráfico da evolução das topologias.](https://drive.google.com/open?id=1nOH2C0uO3gMJyJtck8UEMXqxu9dJh0f3)
+[**Gráfico 2** - Grafo gerado.](https://drive.google.com/open?id=1cwB8uoXOd9ySJUz0bwEuc1EuOAexsVHq)
+
 
 
 
