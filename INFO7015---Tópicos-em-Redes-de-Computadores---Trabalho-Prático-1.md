@@ -42,6 +42,10 @@ O simulador de redes Mininet foi instalado através das documentações disponí
 *   Iperf
 
 
+Todos as configurações foram feitas no seguinte diretório [CS244_jellyfish/](https://github.com/euclidesfjr/TP-01/tree/master/CS244_jellyfish)
+
+https://github.com/euclidesfjr/TP-01/tree/master/CS244_jellyfish
+
 
 
 
