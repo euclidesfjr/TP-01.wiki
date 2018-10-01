@@ -77,6 +77,34 @@ Estes dados foram configurados e extraídos através de alguns scripts que foram
 * [habilita_mptcp.sh](https://github.com/euclidesfjr/TP-01/blob/master/CS244_jellyfish/pox/ext/habilita_mptcp.sh)
 * [treinamentos.sh](https://github.com/euclidesfjr/TP-01/blob/master/CS244_jellyfish/pox/ext/treinamentos.sh)
 
+O script principal é o **treinamentos.sh**, pois é através dele que todas os tipos e formas a serem executadas foram configurados, ao qual no final das execuções, que devem ser geradas as tabelas, conforme a seguir:
+
+- última tabela experimental para a geração com 78 servidores:
+---------------- TABELA DOS RESULTADOS EXTRAÍDOS OS EXPERIMENTOS ------
+----------------------------------------------------------------
+|CONGESTION      | FAT-TREE (78 SVRS)|   JELLYFISH (78 SVRS)   |
+|CONTROL         |        ECMP       | ECMP   |8-SHORTEST PATHS|
+|TCP 1 FLOW      |                   | 48.48% |   35.52%       |
+|TCP 8 FLOWS     |                   | 53.04% |   53.98%       |
+|MPTCP 8 SUBFLOWS|                   | 59.17% |   42.15%       |
+----------------------------------------------------------------
+Execuções dos experimentos realizadas com Sucesso!
+
+- A tabela oficial para os experimentos que se aproximou dos resultados experados, só foram possíveis através da passagem de parâmetros para 10 servidores, como segue:
+---------------- TABELA DOS RESULTADOS EXTRAÍDOS OS EXPERIMENTOS ------
+----------------------------------------------------------------
+|CONGESTION      | FAT-TREE (10 SVRS)|  JELLYFISH (10 SVRS)    |
+|CONTROL         |        ECMP       | ECMP   |8-SHORTEST PATHS|
+|TCP 1 FLOW      |                   | 94.27% |   93.52%       |
+|TCP 8 FLOWS     |                   | 94.91% |   93.36%       |
+|MPTCP 8 SUBFLOWS|                   | 86.44% |   36.64%       |
+----------------------------------------------------------------
+Execuções dos experimentos realizadas com Sucesso!
+
+
+
+
+
 
 
 
