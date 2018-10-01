@@ -58,7 +58,27 @@ A partir deste momento, o programa em Python que gera o gráfico através da bib
 
 [**Gráfico 2** - Grafo gerado.](https://drive.google.com/open?id=1cwB8uoXOd9ySJUz0bwEuc1EuOAexsVHq)
 
-**__________________________________________________________________________________________**
+**____________________________________________________________________________**
+
+- O próxi passo, resultou em diversos experimentos para se tentar conseguir gerar os resultados das topologias. Todos os experimentos foram tentados fazer através de execuções que fossem ao máximo próximo do ambiente proposto, que eram para o Fat-tree = 686 Servidores e para o Jellyfish = 780 Servidores. Entretanto, nenhum ambiente operacional deu condições para tal geração, todos geraram erro. Assim, foram explorados aos máximo o contingente ideal para gerar estes experimentos. Por último como forma de aproximação de resultados, foi tentado configurar 78 servidores para execução do script. Estes scripts, se dão na forma de parâmetros que são apontados em campos específicos, como seguem:
+
+######################################### Parameters #########################################
+iperf_time = 20 # seconds
+switch_switch_link_bw = 400 # Mbps
+switch_host_link_bw = 100 # Mbps
+**r_method =** 'ecmp8' # '8_shortest', 'ecmp64' or '8_shortest'
+number_of_tcp_flows = 1 # should be 1 or 8
+nx_topology = NXTopology(**number_of_servers=**78, switch_graph_degree=3, number_of_links=15)
+##############################################################################################
+
+O parâmetro r_method = é o responsável pelo método e o parâmetro number_of_servers é o responsável pelo número de servidores que se deseja gerar os experimentos. Ao configurar o número alto de servidores o sistema não consegue executar e gera erro, à medida que este valor vai diminuindo, o sistema começa a gerar alguns resultados, por isto que foi tentado gerar com diversas quantidades de servidores, mas se sucesso, os números aceitáveis para a configuração de hardware que possuímos é de 10 servidores, o qual gerou resultados próximos da realidade. Em especial os erros e demora na execução dos experimentos, se dão quando é utilizado MPTCP - multi-caminhos que além de demorar, também gera erro.
+Estes dados foram configurados e extraídos através de alguns scripts que foram construídos, são eles:
+* [desabilita_mptcp.sh](https://github.com/euclidesfjr/TP-01/blob/master/CS244_jellyfish/pox/ext/desabilita_mptcp.sh)
+* [habilita_mptcp.sh](https://github.com/euclidesfjr/TP-01/blob/master/CS244_jellyfish/pox/ext/habilita_mptcp.sh)
+* [treinamentos.sh](https://github.com/euclidesfjr/TP-01/blob/master/CS244_jellyfish/pox/ext/treinamentos.sh)
+
+
+
 
 
 
