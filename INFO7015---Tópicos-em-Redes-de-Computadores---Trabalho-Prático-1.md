@@ -3,7 +3,7 @@ Este trabalho consiste em fazer a reprodução do artigo intitulado "_Jellyfish:
 **Fonte do artigo:** [http://pbg.cs.illinois.edu/papers/jellyfish-nsdi12.pdf](http://pbg.cs.illinois.edu/papers/jellyfish-nsdi12.pdf)
 
 **Autores:** Singla, A., Hong, C. Y., Popa, L., & Godfrey, P. B. (2012, April). Jellyfish: Networking Data Centers, Randomly. In NSDI (Vol. 12, pp. 1-6).
-**__________________________________________________________________________________________________**
+**__________________________________________________________________________________________**
 
 ## **Estado da arte**
 
@@ -55,7 +55,11 @@ A primeira execução foi gerar o gráfico e para isto, deve-se executar o segui
 A partir deste momento, o programa em Python que gera o gráfico através da biblioteca Networkx que é instanciada na classse class NXTopology. Assim, todo o desenvolvimento para a geração do gráfico, foi possível. O que a figura 1 neste momento apresenta, são valores próximos do gráfico original, bem como a figura 2, apresenta o Grafo geral da rede criada na execução do programa.
 
 [**Gráfico 1** - Gráfico da evolução das topologias.](https://drive.google.com/open?id=1nOH2C0uO3gMJyJtck8UEMXqxu9dJh0f3)
+
 [**Gráfico 2** - Grafo gerado.](https://drive.google.com/open?id=1cwB8uoXOd9ySJUz0bwEuc1EuOAexsVHq)
+
+**__________________________________________________________________________________________**
+
 
 
 
